@@ -1,0 +1,1330 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 19: Hobbies e Tempo Livre - Francês</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Fontes Google (Playfair para títulos, Inter para leitura limpa) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --france-blue: #0055A4;
+            --france-red: #EF4135;
+            --france-white: #FFFFFF;
+            --text-dark: #1f2937;
+            --bg-color: #f3f4f6;
+            --card-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: var(--bg-color); 
+            color: var(--text-dark); 
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        .title-font { font-family: 'Playfair Display', serif; }
+        .fr-blue-text { color: var(--france-blue); }
+        .fr-red-text { color: var(--france-red); }
+
+        /* Container Principal com margens seguras para Mobile */
+        .page-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background: white;
+            min-height: 100vh;
+            box-shadow: 0 0 20px rgba(0,0,0,0.05);
+        }
+
+        /* Botão Menu (Topo e Rodapé) */
+        .menu-btn {
+            display: block;
+            background-color: var(--text-dark);
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1em;
+            margin-bottom: 30px;
+            transition: all 0.3s ease;
+            box-shadow: var(--card-shadow);
+        }
+        .menu-btn:hover {
+            background-color: var(--france-blue);
+            transform: translateY(-2px);
+        }
+
+        /* Cabeçalho da Aula */
+        .lesson-header { 
+            padding: 2rem 1.5rem; 
+            background: linear-gradient(to bottom right, #f0f5ff, #e0ebff);
+            border-left: 8px solid var(--france-blue); 
+            text-align: center; 
+            border-radius: 12px; 
+            margin-bottom: 2.5rem;
+        }
+        .lesson-header h2 { font-size: 1.2rem; color: var(--france-red); font-weight: 700; text-transform: uppercase; letter-spacing: 1px;}
+        .lesson-header h1 { font-size: 2.4rem; color: var(--france-blue); margin: 0.5rem 0; line-height: 1.2; }
+        .lesson-header p { font-size: 1.05rem; color: #4b5563; margin-top: 1rem; }
+
+        /* Títulos de Seção */
+        .section-header { 
+            font-family: 'Playfair Display', serif; 
+            font-size: 1.8rem; 
+            color: var(--france-blue); 
+            border-bottom: 3px solid var(--france-blue); 
+            padding-bottom: 0.5rem; 
+            margin-top: 2.5rem; 
+            margin-bottom: 1.5rem; 
+            display: flex; 
+            align-items: center; 
+        }
+        .section-header span { font-size: 2rem; margin-right: 0.8rem; }
+
+        /* Caixas de Texto (Gramática/Dicas) */
+        .grammar-box { 
+            background-color: #f9fafb; 
+            border: 1px solid #e5e7eb; 
+            border-radius: 12px; 
+            padding: 1.5rem; 
+            margin-bottom: 1.5rem; 
+        }
+        .grammar-box h4 { 
+            font-family: 'Playfair Display', serif; 
+            font-size: 1.4rem; 
+            color: var(--france-blue); 
+            margin-top: 0; 
+            margin-bottom: 1rem; 
+        }
+        
+        /* Dica de Pronúncia */
+        .pronunciation-tip { 
+            background-color: #fffbe6; 
+            border: 1px solid #fde68a; 
+            border-left: 5px solid #f59e0b; 
+            padding: 1.5rem; 
+            margin-top: 1.5rem; 
+            margin-bottom: 1.5rem;
+            border-radius: 12px; 
+        }
+        .pronunciation-tip h4 { color: #b45309; font-family: 'Playfair Display', serif; font-size: 1.3rem; margin-bottom: 0.8rem; margin-top: 0;}
+        .ipa-sound { font-weight: bold; color: #b45309; }
+
+        /* Tabelas Clássicas Otimizadas (Para Gramática) */
+        .table-wrapper { overflow-x: auto; margin-top: 1rem; margin-bottom: 1rem; border-radius: 8px; border: 1px solid #d1d5db; }
+        .grammar-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; min-width: 400px; }
+        .grammar-table th, .grammar-table td { border: 1px solid #d1d5db; padding: 12px; text-align: left; vertical-align: middle; }
+        .grammar-table th { background-color: #dbeafe; color: #1e3a8a; font-weight: 600; }
+        .grammar-table tr:nth-child(even) { background-color: #f3f4f6; }
+
+        /* Botão de Áudio Inline (Para as Tabelas de Gramática) */
+        .inline-audio-btn {
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 1.1em;
+            margin-left: 6px;
+            color: var(--france-blue);
+            transition: transform 0.2s;
+            padding: 0;
+            vertical-align: middle;
+        }
+        .inline-audio-btn:hover {
+            transform: scale(1.2);
+        }
+
+        /* ========================================================
+           GRID RESPONSIVO DE CARDS (Para Frases e Vocabulário)
+           ======================================================== */
+        .vocab-grid {
+            display: grid;
+            grid-template-columns: 1fr; /* 1 coluna no mobile */
+            gap: 15px;
+            margin-top: 1.5rem;
+            margin-bottom: 2.5rem;
+        }
+        @media (min-width: 600px) {
+            .vocab-grid { grid-template-columns: 1fr 1fr; } /* 2 colunas no desktop/tablet */
+        }
+
+        .vocab-item {
+            background-color: #ffffff;
+            border: 1px solid #e5e7eb;
+            border-radius: 10px;
+            padding: 16px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            border-left: 4px solid var(--france-blue);
+        }
+
+        /* Topo do Card: Exemplo em Francês + Botão de Áudio */
+        .vocab-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 10px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #f3f4f6;
+        }
+        .vocab-fr {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            padding-right: 10px;
+        }
+        .vocab-ipa-word {
+            display: block;
+            font-family: Consolas, monospace;
+            font-size: 0.9rem;
+            color: var(--france-red);
+            margin-top: 4px;
+        }
+        
+        /* Botão de Áudio */
+        .audio-btn {
+            background-color: #f0f5ff;
+            border: 1px solid #dbeafe;
+            border-radius: 50%;
+            width: 44px;
+            height: 44px;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.2s;
+            flex-shrink: 0;
+            color: var(--france-blue);
+        }
+        .audio-btn:hover, .audio-btn:active {
+            background-color: var(--france-blue);
+            color: white;
+            transform: scale(1.05);
+        }
+
+        /* Detalhes do Card */
+        .vocab-details {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        .vocab-pt {
+            font-size: 0.95rem;
+            color: #374151;
+            font-weight: 600;
+        }
+        .vocab-tip {
+            font-size: 0.85rem;
+            color: #6b7280;
+            font-style: italic;
+            background: #f9fafb;
+            padding: 6px;
+            border-radius: 4px;
+            margin-top: 4px;
+        }
+
+        /* Texto e Quiz */
+        .text-container { background-color: #fff; border: 1px solid #e5e7eb; padding: 1.5rem; border-radius: 12px; line-height: 1.6; margin-bottom: 1.5rem;}
+        .quiz-container { background-color: #f0f5ff; border: 1px solid #93c5fd; padding: 1.5rem; margin-top: 1.5rem; border-radius: 12px; }
+        .quiz-container ol { list-style-type: decimal; padding-left: 1.5rem; }
+        .quiz-container li { margin-bottom: 1rem; font-weight: 600;}
+        .quiz-container ul { list-style-type: upper-alpha; padding-left: 1.5rem; margin-top: 0.5rem; font-weight: 400;}
+        
+        /* Secção 6: Exercícios */
+        .exercises-container { background-color: #fafafa; border: 1px solid #e5e7eb; padding: 1.5rem; border-radius: 12px; }
+        .exercises-container ol { list-style-type: decimal; padding-left: 1.5rem; }
+        .exercises-container li { margin-bottom: 0.8rem; }
+        .fill-in-blank { display: inline-block; width: 100px; border-bottom: 1px solid #999; margin: 0 5px; text-align: center; }
+
+        /* Acordeão (Gabarito) */
+        details { cursor: pointer; margin-top: 1.5rem; background: white; border: 1px solid #e5e7eb; border-radius: 8px; padding: 10px; }
+        summary { font-weight: 600; color: var(--france-blue); padding-left: 5px; outline: none; }
+        .answer { background-color: #e0f2fe; padding: 1rem; border-radius: 5px; margin-top: 1rem; font-size: 0.95rem; color: #1e3a8a;}
+
+        /* Rodapé */
+        .page-footer { margin-top: 3rem; padding-top: 1rem; text-align: center; }
+        .footer-line { display: flex; height: 4px; width: 100%; margin-top: 1rem; }
+    </style>
+</head>
+<body>
+
+    <div class="page-container">
+        
+        <!-- Botão Voltar ao Menu (TOPO) -->
+        <a href="https://espaco-liberdade.github.io/FRA/" class="menu-btn">
+            ⬅ VOLTAR AO MENU PRINCIPAL
+        </a>
+
+        <!-- Secção 1: Apresentação da Aula -->
+        <header class="lesson-header">
+            <h2>Aula 19</h2>
+            <h1 class="title-font">Hobbies e Tempo Livre</h1>
+            <p><strong>Tema Central:</strong> Falar sobre interesses e atividades de lazer. <br>
+            <strong>Foco Gramatical:</strong> O <code>Imparfait</code> (introdução).</p>
+        </header>
+
+        <!-- Secção 2: Aula Gramatical -->
+        <section>
+            <h3 class="section-header"><span>📖</span>Aula Gramatical</h3>
+            
+            <div class="grammar-box">
+                <h4>Subtópico 1: O Imperfeito (L'Imparfait) - Formação</h4>
+                <p>O <code>Imparfait</code> é um tempo verbal do passado usado para descrever cenários, hábitos, ações contínuas ou estados. Corresponde ao nosso Pretérito Imperfeito (ex: eu fazia, eu era, eu gostava).</p>
+                <p class="mt-2 font-bold text-gray-800">A sua formação é muito regular. Para a maioria dos verbos, a regra é:</p>
+                <ol class="list-decimal pl-5 mt-2 space-y-1 text-gray-700">
+                    <li>Pegue na forma do verbo no presente do indicativo com <strong>nous</strong>. (Ex: nous parl<strong>ons</strong>, nous finiss<strong>ons</strong>).</li>
+                    <li>Retire a terminação <strong>-ons</strong> para encontrar o radical. (Ex: parl-, finiss-).</li>
+                    <li>Adicione as terminações do <code>imparfait</code>.</li>
+                </ol>
+                
+                <div class="table-wrapper mt-4">
+                    <table class="grammar-table text-center">
+                        <thead>
+                            <tr>
+                                <th>Pronome</th>
+                                <th>Terminação</th>
+                                <th>Exemplo com <code>parler</code></th>
+                                <th>Exemplo com <code>finir</code></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Je</strong></td>
+                                <td>-ais</td>
+                                <td>je parl<strong>ais</strong> <button class="inline-audio-btn text-xs" onclick="playAudio(`je parlais`)">🔊</button></td>
+                                <td>je finiss<strong>ais</strong> <button class="inline-audio-btn text-xs" onclick="playAudio(`je finissais`)">🔊</button></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Tu</strong></td>
+                                <td>-ais</td>
+                                <td>tu parl<strong>ais</strong> <button class="inline-audio-btn text-xs" onclick="playAudio(`tu parlais`)">🔊</button></td>
+                                <td>tu finiss<strong>ais</strong> <button class="inline-audio-btn text-xs" onclick="playAudio(`tu finissais`)">🔊</button></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Il/Elle/On</strong></td>
+                                <td>-ait</td>
+                                <td>il parl<strong>ait</strong> <button class="inline-audio-btn text-xs" onclick="playAudio(`il parlait`)">🔊</button></td>
+                                <td>il finiss<strong>ait</strong> <button class="inline-audio-btn text-xs" onclick="playAudio(`il finissait`)">🔊</button></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Nous</strong></td>
+                                <td>-ions</td>
+                                <td>nous parl<strong>ions</strong> <button class="inline-audio-btn text-xs" onclick="playAudio(`nous parlions`)">🔊</button></td>
+                                <td>nous finiss<strong>ions</strong> <button class="inline-audio-btn text-xs" onclick="playAudio(`nous finissions`)">🔊</button></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Vous</strong></td>
+                                <td>-iez</td>
+                                <td>vous parl<strong>iez</strong> <button class="inline-audio-btn text-xs" onclick="playAudio(`vous parliez`)">🔊</button></td>
+                                <td>vous finiss<strong>iez</strong> <button class="inline-audio-btn text-xs" onclick="playAudio(`vous finissiez`)">🔊</button></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Ils/Elles</strong></td>
+                                <td>-aient</td>
+                                <td>ils parl<strong>aient</strong> <button class="inline-audio-btn text-xs" onclick="playAudio(`ils parlaient`)">🔊</button></td>
+                                <td>elles finiss<strong>aient</strong> <button class="inline-audio-btn text-xs" onclick="playAudio(`elles finissaient`)">🔊</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="mt-4 p-3 bg-red-50 border-l-4 border-red-500 rounded text-sm text-gray-800"><strong>Única Exceção:</strong> O verbo <strong>être</strong> é a única exceção. O seu radical é <strong>ét-</strong>. <br>
+                (j'étais <button class="inline-audio-btn text-xs" onclick="playAudio(`j'étais`)">🔊</button>, tu étais <button class="inline-audio-btn text-xs" onclick="playAudio(`tu étais`)">🔊</button>, il était <button class="inline-audio-btn text-xs" onclick="playAudio(`il était`)">🔊</button>, nous étions <button class="inline-audio-btn text-xs" onclick="playAudio(`nous étions`)">🔊</button>, vous étiez <button class="inline-audio-btn text-xs" onclick="playAudio(`vous étiez`)">🔊</button>, ils étaient <button class="inline-audio-btn text-xs" onclick="playAudio(`ils étaient`)">🔊</button>).</p>
+            </div>
+
+            <div class="grammar-box">
+                <h4>Subtópico 2: Usos do Imparfait vs. Passé Composé</h4>
+                <p>A grande questão é: quando usar <code>imparfait</code> e quando usar <code>passé composé</code>? A diferença é fundamental.</p>
+                
+                <div class="table-wrapper mt-4">
+                    <table class="grammar-table">
+                        <thead>
+                            <tr>
+                                <th>Uso do <code>Imparfait</code></th>
+                                <th>Uso do <code>Passé Composé</code></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Descrição:</strong> Para descrever o cenário, o tempo, as pessoas, os sentimentos no passado.<br><br><em>Ex: Il fais<strong>ait</strong> beau et les gens ét<strong>aient</strong> contents.</em> <button class="inline-audio-btn text-sm" onclick="playAudio(`Il faisait beau et les gens étaient contents.`)">🔊</button><br><span class="text-xs text-gray-500">(Fazia bom tempo e as pessoas estavam contentes.)</span></td>
+                                <td><strong>Ação Pontual:</strong> Para uma ação principal, única e concluída.<br><br><em>Ex: Soudain, le téléphone <strong>a sonné</strong>.</em> <button class="inline-audio-btn text-sm" onclick="playAudio(`Soudain, le téléphone a sonné.`)">🔊</button><br><span class="text-xs text-gray-500">(De repente, o telefone tocou.)</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Hábitos:</strong> Para ações que se repetiam no passado.<br><br><em>Ex: Tous les dimanches, nous all<strong>ions</strong> chez mes grands-parents.</em> <button class="inline-audio-btn text-sm" onclick="playAudio(`Tous les dimanches, nous allions chez mes grands-parents.`)">🔊</button><br><span class="text-xs text-gray-500">(Todos os domingos, nós íamos a casa dos meus avós.)</span></td>
+                                <td><strong>Sequência de Ações:</strong> Para contar uma história com várias ações concluídas.<br><br><em>Ex: Je <strong>suis entré</strong>, j'<strong>ai enlevé</strong> mon manteau et je <strong>me suis assis</strong>.</em> <button class="inline-audio-btn text-sm" onclick="playAudio(`Je suis entré, j'ai enlevé mon manteau et je me suis assis.`)">🔊</button><br><span class="text-xs text-gray-500">(Entrei, tirei o casaco e sentei-me.)</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Ação Secundária:</strong> Para uma ação que estava a acontecer quando outra a interrompeu.<br><br><em>Ex: Je lis<strong>ais</strong> un livre quand il est arrivé.</em> <button class="inline-audio-btn text-sm" onclick="playAudio(`Je lisais un livre quand il est arrivé.`)">🔊</button><br><span class="text-xs text-gray-500">(Eu estava a ler um livro quando ele chegou.)</span></td>
+                                <td><strong>Ação que Interrompe:</strong> A ação principal que interrompe a ação secundária.<br><br><em>Ex: Je lisais un livre quand il <strong>est arrivé</strong>.</em> <button class="inline-audio-btn text-sm" onclick="playAudio(`Je lisais un livre quand il est arrivé.`)">🔊</button><br><span class="text-xs text-gray-500">(Eu estava a ler um livro quando ele chegou.)</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="pronunciation-tip">
+                <h4>💡 Dica de Pronúncia: As Terminações do "Imparfait"</h4>
+                <p>As terminações <strong>-ais, -ais, -ait, -aient</strong> são todas pronunciadas da mesma forma: um som de "é" aberto, como em "café". <span class="ipa-sound">/ɛ/</span>.</p>
+                <p class="mt-2">Portanto, <code>je parlais</code> <button class="inline-audio-btn text-sm" onclick="playAudio(`je parlais`)">🔊</button>, <code>tu parlais</code> <button class="inline-audio-btn text-sm" onclick="playAudio(`tu parlais`)">🔊</button>, <code>il parlait</code> <button class="inline-audio-btn text-sm" onclick="playAudio(`il parlait`)">🔊</button>, <code>ils parlaient</code> <button class="inline-audio-btn text-sm" onclick="playAudio(`ils parlaient`)">🔊</button> soam exatamente da mesma maneira! A diferença está apenas na escrita e no contexto. As únicas que soam diferente são <code>nous parlions</code> <button class="inline-audio-btn text-sm" onclick="playAudio(`nous parlions`)">🔊</button> <span class="ipa-sound">/paʁ.ljɔ̃/</span> e <code>vous parliez</code> <button class="inline-audio-btn text-sm" onclick="playAudio(`vous parliez`)">🔊</button> <span class="ipa-sound">/paʁ.lje/</span>.</p>
+            </div>
+        </section>
+
+        <!-- Secção 3: Frases do Tema (Convertidas em Mobile Cards) -->
+        <section>
+            <h3 class="section-header"><span>🗣️</span>Frases do Tema</h3>
+            <p class="mb-4 text-gray-600">Ouça atentamente a pronúncia de cada frase e tente repetir em voz alta. Clique no botão de áudio 🔊 para escutar a voz nativa.</p>
+
+            <!-- Grupo 1: Hábitos na Infância e Lazer -->
+            <h4 class="title-font text-2xl text-center fr-blue-text mt-8 mb-4">Hábitos na Infância e Lazer</h4>
+            <div class="vocab-grid">
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Quand j'étais petit(e), je jouais au football. <span class="vocab-ipa-word">/kɑ̃ ʒe.tɛ pə.ti ʒə ʒwɛ o fut.bɔl/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Quand j'étais petit, je jouais au football.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Quando eu era pequeno(a), jogava futebol.</div>
+                        <div class="vocab-tip">Pronúncia: can jê-té pe-tí, je ju-é ô fute-bóle</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Elle aimait lire des romans d'aventure. <span class="vocab-ipa-word">/ɛl‿ ɛ.mɛ liʁ de ʁɔ.mɑ̃ da.vɑ̃.tyʁ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Elle aimait lire des romans d'aventure.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Ela gostava de ler romances de aventura.</div>
+                        <div class="vocab-tip">Pronúncia: él é-mé lír dê Ro-man da-van-túr</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Nous faisions de la randonnée tous les week-ends. <span class="vocab-ipa-word">/nu fə.zjɔ̃ də la ʁɑ̃.dɔ.ne tu le wi.kɛnd/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Nous faisions de la randonnée tous les week-ends.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Nós fazíamos caminhadas todos os fins de semana.</div>
+                        <div class="vocab-tip">Pronúncia: nu fe-zi-on de la Ran-do-nê tu lê uí-quénde</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Vous alliez souvent au cinéma ? <span class="vocab-ipa-word">/vu.z‿ a.lje su.vɑ̃ o si.ne.ma/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Vous alliez souvent au cinéma ?`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Vocês iam muitas vezes ao cinema?</div>
+                        <div class="vocab-tip">Pronúncia: vu-za-li-ê su-van ô si-nê-má</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Ils collectionnaient les timbres. <span class="vocab-ipa-word">/il kɔ.lɛk.sjɔ.nɛ le tɛ̃bʁ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Ils collectionnaient les timbres.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Eles colecionavam selos.</div>
+                        <div class="vocab-tip">Pronúncia: il co-lec-si-o-né lê tâmbre</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Avant, je ne regardais jamais la télé. <span class="vocab-ipa-word">/a.vɑ̃ ʒə nə ʁə.ɡaʁ.dɛ ʒa.mɛ la te.le/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Avant, je ne regardais jamais la télé.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Antes, eu nunca via televisão.</div>
+                        <div class="vocab-tip">Pronúncia: a-van, je ne Re-gar-dé ja-mé la tê-lê</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Tu passais tes vacances à la mer. <span class="vocab-ipa-word">/ty pa.sɛ tɛ va.kɑ̃s a la mɛʁ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Tu passais tes vacances à la mer.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Tu passavas as tuas férias no mar.</div>
+                        <div class="vocab-tip">Pronúncia: tu pa-sé tê va-cânse á la mér</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Ma mère cuisinait de bons gâteaux. <span class="vocab-ipa-word">/ma mɛʁ kɥi.zi.nɛ də bɔ̃ ɡa.to/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Ma mère cuisinait de bons gâteaux.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A minha mãe cozinhava bons bolos.</div>
+                        <div class="vocab-tip">Pronúncia: ma mér cui-zi-né de bon ga-tô</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Nous écoutions de la musique rock. <span class="vocab-ipa-word">/nu.z‿ e.ku.tjɔ̃ də la my.zik ʁɔk/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Nous écoutions de la musique rock.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Nós ouvíamos música rock.</div>
+                        <div class="vocab-tip">Pronúncia: nu-zê-cu-ti-on de la mu-zíque róque</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Qu'est-ce que tu faisais pendant ton temps libre ? <span class="vocab-ipa-word">/kɛs kə ty fə.zɛ pɑ̃.dɑ̃ tɔ̃ tɑ̃ libʁ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Qu'est-ce que tu faisais pendant ton temps libre ?`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O que é que fazias durante o teu tempo livre?</div>
+                        <div class="vocab-tip">Pronúncia: quésse que tu fe-zé pan-dan ton tan líbre</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">J'adorais faire du vélo dans le parc. <span class="vocab-ipa-word">/ʒa.dɔ.ʁɛ fɛʁ dy ve.lo dɑ̃ lə paʁk/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`J'adorais faire du vélo dans le parc.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Eu adorava andar de bicicleta no parque.</div>
+                        <div class="vocab-tip">Pronúncia: ja-do-ré fér du vê-lô dan le párque</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Elle dessinait tout le temps. <span class="vocab-ipa-word">/ɛl dɛ.si.nɛ tu lə tɑ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Elle dessinait tout le temps.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Ela desenhava o tempo todo.</div>
+                        <div class="vocab-tip">Pronúncia: él de-si-né tu le tan</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Mon père jardinait le dimanche. <span class="vocab-ipa-word">/mɔ̃ pɛʁ ʒaʁ.di.nɛ lə di.mɑ̃ʃ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Mon père jardinait le dimanche.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O meu pai fazia jardinagem ao domingo.</div>
+                        <div class="vocab-tip">Pronúncia: mon pér jar-di-né le di-mânxe</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Vous jouiez d'un instrument de musique ? <span class="vocab-ipa-word">/vu ʒwi.je dɛ̃.n‿ ɛ̃s.tʁy.mɑ̃ də my.zik/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Vous jouiez d'un instrument de musique ?`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O senhor tocava um instrumento musical?</div>
+                        <div class="vocab-tip">Pronúncia: vu juí-iê dan an-stru-man de mu-zíque</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Oui, je jouais du piano. <span class="vocab-ipa-word">/wi ʒə ʒwɛ dy pja.no/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Oui, je jouais du piano.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Sim, eu tocava piano.</div>
+                        <div class="vocab-tip">Pronúncia: uí, je ju-é du pi-a-nô</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Elles chantaient dans une chorale. <span class="vocab-ipa-word">/ɛl ʃɑ̃.tɛ dɑ̃.z‿ yn kɔ.ʁal/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Elles chantaient dans une chorale.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Elas cantavam num coro.</div>
+                        <div class="vocab-tip">Pronúncia: él xan-té dan-zun co-Rále</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Il préférait les jeux vidéo. <span class="vocab-ipa-word">/il pʁe.fe.ʁɛ le ʒø vi.de.o/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Il préférait les jeux vidéo.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Ele preferia videojogos.</div>
+                        <div class="vocab-tip">Pronúncia: il pre-fê-Ré lê jé vi-dê-ô</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Nous nagions à la piscine municipale. <span class="vocab-ipa-word">/nu na.ʒjɔ̃ a la pi.sin my.ni.si.pal/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Nous nagions à la piscine municipale.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Nós nadávamos na piscina municipal.</div>
+                        <div class="vocab-tip">Pronúncia: nu na-ji-on á la pi-síne mu-ni-si-pále</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Grupo 2: Descrições e Contexto no Passado -->
+            <h4 class="title-font text-2xl text-center fr-blue-text mt-8 mb-4">Descrições e Contexto no Passado</h4>
+            <div class="vocab-grid">
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Quand il pleuvait, je restais à la maison. <span class="vocab-ipa-word">/kɑ̃.t‿ il plœ.vɛ ʒə ʁɛs.tɛ a la mɛ.zɔ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Quand il pleuvait, je restais à la maison.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Quando chovia, eu ficava em casa.</div>
+                        <div class="vocab-tip">Pronúncia: can-til ple-vé, je Rés-té á la mê-zon</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Autrefois, les gens écrivaient des lettres. <span class="vocab-ipa-word">/ot.ʁə.fwa le ʒɑ̃.z‿ e.kʁi.vɛ de lɛtʁ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Autrefois, les gens écrivaient des lettres.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Antigamente, as pessoas escreviam cartas.</div>
+                        <div class="vocab-tip">Pronúncia: ô-tre-fuá, lê jan-zê-cri-vé dê létre</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Le soleil brillait et les oiseaux chantaient. <span class="vocab-ipa-word">/lə sɔ.lɛj bʁi.jɛ e le.z‿ wa.zo ʃɑ̃.tɛ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Le soleil brillait et les oiseaux chantaient.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O sol brilhava e os pássaros cantavam.</div>
+                        <div class="vocab-tip">Pronúncia: le so-léie bri-ié e lê-zuá-zô xan-té</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Mon frère et moi, nous partagions la même chambre. <span class="vocab-ipa-word">/mɔ̃ fʁɛʁ e mwa nu paʁ.ta.ʒjɔ̃ la mɛm ʃɑ̃bʁ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Mon frère et moi, nous partagions la même chambre.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O meu irmão e eu partilhávamos o mesmo quarto.</div>
+                        <div class="vocab-tip">Pronúncia: mon frér e muá, nu par-ta-ji-on la méme xâmbre</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Vous habitiez où avant ? <span class="vocab-ipa-word">/vu.z‿ a.bi.tje u a.vɑ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Vous habitiez où avant ?`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Onde é que moravam antes?</div>
+                        <div class="vocab-tip">Pronúncia: vu-za-bi-ti-ê u a-van</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Nous habitions à la campagne. <span class="vocab-ipa-word">/nu.z‿ a.bi.tjɔ̃ a la kɑ̃.paɲ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Nous habitions à la campagne.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Nós morávamos no campo.</div>
+                        <div class="vocab-tip">Pronúncia: nu-za-bi-ti-on á la cam-pá-nhe</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Ils couraient dans le jardin. <span class="vocab-ipa-word">/il ku.ʁɛ dɑ̃ lə ʒa.ʁdɛ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Ils couraient dans le jardin.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Eles corriam no jardim.</div>
+                        <div class="vocab-tip">Pronúncia: il cu-Ré dan le jar-dan</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Elle parlait trois langues. <span class="vocab-ipa-word">/ɛl paʁ.lɛ tʁwa lɑ̃ɡ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Elle parlait trois langues.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Ela falava três línguas.</div>
+                        <div class="vocab-tip">Pronúncia: él par-lé truá lângue</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Nous apprenions le français. <span class="vocab-ipa-word">/nu.z‿ a.pʁə.njɔ̃ lə fʁɑ̃.sɛ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Nous apprenions le français.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Nós estávamos a aprender francês.</div>
+                        <div class="vocab-tip">Pronúncia: nu-za-pre-ni-on le fran-sé</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Il pleuvait, alors je suis resté à l'intérieur. <span class="vocab-ipa-word">/il plœ.vɛ a.lɔʁ ʒə sɥi ʁɛs.te a lɛ̃.te.ʁjœʁ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Il pleuvait, alors je suis resté à l'intérieur.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Estava a chover, então eu fiquei dentro de casa.</div>
+                        <div class="vocab-tip">Pronúncia: il ple-vé, a-lór je suí Rés-té á lan-tê-Ri-ér</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Chaque été, ma famille louait une maison. <span class="vocab-ipa-word">/ʃak‿ e.te ma fa.mij lwɛ.t‿ yn mɛ.zɔ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Chaque été, ma famille louait une maison.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Todos os verões, a minha família alugava uma casa.</div>
+                        <div class="vocab-tip">Pronúncia: xá-quê-tê, ma fa-mí-ie lu-é-tun mê-zon</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Les rues étaient calmes à cette heure-là. <span class="vocab-ipa-word">/le ʁy e.tɛ kalm a sɛ.t‿ œʁ la/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Les rues étaient calmes à cette heure-là.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">As ruas estavam calmas àquela hora.</div>
+                        <div class="vocab-tip">Pronúncia: lê Ru ê-té cálme á séte-ér-lá</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Je prenais le bus pour aller à l'école. <span class="vocab-ipa-word">/ʒə pʁə.nɛ lə bys puʁ a.le a le.kɔl/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Je prenais le bus pour aller à l'école.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Eu apanhava o autocarro para ir para a escola.</div>
+                        <div class="vocab-tip">Pronúncia: je pre-né le bus pur a-lê á lê-cóle</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Elle portait toujours une robe bleue. <span class="vocab-ipa-word">/ɛl pɔʁ.tɛ tu.ʒuʁ yn ʁɔb blø/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Elle portait toujours une robe bleue.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Ela vestia sempre um vestido azul.</div>
+                        <div class="vocab-tip">Pronúncia: él por-té tu-júr un Róbe blé</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Il y avait beaucoup de monde. <span class="vocab-ipa-word">/il i a.vɛ bo.ku də mɔ̃d/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Il y avait beaucoup de monde.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Havia muita gente.</div>
+                        <div class="vocab-tip">Pronúncia: il i a-vé bô-cu de mônde</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Grupo 3: Pensamentos, Estados e Ações Contínuas -->
+            <h4 class="title-font text-2xl text-center fr-blue-text mt-8 mb-4">Pensamentos, Estados e Ações Contínuas</h4>
+            <div class="vocab-grid">
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Tu avais beaucoup d'amis. <span class="vocab-ipa-word">/ty a.vɛ bo.ku da.mi/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Tu avais beaucoup d'amis.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Tu tinhas muitos amigos.</div>
+                        <div class="vocab-tip">Pronúncia: tu a-vé bô-cu da-mí</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Elle était toujours en train de lire. <span class="vocab-ipa-word">/ɛl‿ e.tɛ tu.ʒuʁ ɑ̃ tʁɛ̃ də liʁ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Elle était toujours en train de lire.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Ela estava sempre a ler.</div>
+                        <div class="vocab-tip">Pronúncia: él ê-té tu-júr an tran de lír</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Je pensais que tu aimais la photographie. <span class="vocab-ipa-word">/ʒə pɑ̃.sɛ kə ty ɛ.mɛ la fɔ.tɔ.ɡʁa.fi/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Je pensais que tu aimais la photographie.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Eu pensava que tu gostavas de fotografia.</div>
+                        <div class="vocab-tip">Pronúncia: je pan-sé que tu é-mé la fo-to-gra-fí</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Vous compreniez tout ? <span class="vocab-ipa-word">/vu kɔ̃.pʁə.nje tu/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Vous compreniez tout ?`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Percebia tudo?</div>
+                        <div class="vocab-tip">Pronúncia: vu con-pre-ni-ê tu</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Nous voulions voyager. <span class="vocab-ipa-word">/nu vu.ljɔ̃ vwa.ja.ʒe/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Nous voulions voyager.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Nós queríamos viajar.</div>
+                        <div class="vocab-tip">Pronúncia: nu vu-li-on vuá-ia-jê</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">J'écrivais dans mon journal intime. <span class="vocab-ipa-word">/ʒe.kʁi.vɛ dɑ̃ mɔ̃ ʒuʁ.nal ɛ̃.tim/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`J'écrivais dans mon journal intime.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Eu escrevia no meu diário.</div>
+                        <div class="vocab-tip">Pronúncia: jê-cri-vé dan mon jur-nál an-time</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Elle connaissait bien la ville. <span class="vocab-ipa-word">/ɛl kɔ.nɛ.sɛ bjɛ̃ la vil/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Elle connaissait bien la ville.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Ela conhecia bem a cidade.</div>
+                        <div class="vocab-tip">Pronúncia: él co-né-sé bi-an la víle</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Nous buvions du thé ensemble. <span class="vocab-ipa-word">/nu by.vjɔ̃ dy te ɑ̃.sɑ̃bl/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Nous buvions du thé ensemble.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Nós bebíamos chá juntos.</div>
+                        <div class="vocab-tip">Pronúncia: nu bu-vi-on du tê an-sâm-ble</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Ils allaient à la pêche le matin. <span class="vocab-ipa-word">/il.z‿ a.lɛ a la pɛʃ lə ma.tɛ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Ils allaient à la pêche le matin.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Eles iam à pesca de manhã.</div>
+                        <div class="vocab-tip">Pronúncia: il-za-lé á la péxe le ma-tan</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Le soir, je lisais avant de dormir. <span class="vocab-ipa-word">/lə swaʁ ʒə li.zɛ a.vɑ̃ də dɔʁ.miʁ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Le soir, je lisais avant de dormir.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">À noite, eu lia antes de dormir.</div>
+                        <div class="vocab-tip">Pronúncia: le suár, je li-zé a-van de dor-mír</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Quand tu m'as appelé, je dormais. <span class="vocab-ipa-word">/kɑ̃ ty ma a.ple ʒə dɔʁ.mɛ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Quand tu m'as appelé, je dormais.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Quando me ligaste, eu estava a dormir.</div>
+                        <div class="vocab-tip">Pronúncia: can tu má a-pe-lê, je dor-mé</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">On ne savait pas quoi faire. <span class="vocab-ipa-word">/ɔ̃ nə sa.vɛ pa kwa fɛʁ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`On ne savait pas quoi faire.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A gente não sabia o que fazer.</div>
+                        <div class="vocab-tip">Pronúncia: on ne sa-vé pá cuá fér</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Je croyais qu'il était en retard. <span class="vocab-ipa-word">/ʒə kʁwa.jɛ kil‿ e.tɛ.t‿ ɑ̃ ʁə.taʁ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Je croyais qu'il était en retard.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Eu acreditava que ele estava atrasado.</div>
+                        <div class="vocab-tip">Pronúncia: je cruá-ié qui-lê-té-tan Re-tár</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Vous aviez un chien, n'est-ce pas ? <span class="vocab-ipa-word">/vu.z‿ a.vje ɛ̃ ʃjɛ̃ nɛs pa/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Vous aviez un chien, n'est-ce pas ?`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O senhor tinha um cão, não tinha?</div>
+                        <div class="vocab-tip">Pronúncia: vu-za-vi-ê an xi-an, nésse pá?</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Il fallait travailler dur. <span class="vocab-ipa-word">/il fa.lɛ tʁa.va.je dyʁ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Il fallait travailler dur.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Era preciso trabalhar arduamente.</div>
+                        <div class="vocab-tip">Pronúncia: il fa-lé tra-va-iê dúr</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Elles se promenaient souvent dans la forêt. <span class="vocab-ipa-word">/ɛl sə pʁɔ.mə.nɛ su.vɑ̃ dɑ̃ la fɔ.ʁɛ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Elles se promenaient souvent dans la forêt.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Elas passeavam muitas vezes na floresta.</div>
+                        <div class="vocab-tip">Pronúncia: él se pro-me-né su-van dan la fo-Ré</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Secção 4: Texto e Quiz -->
+        <section>
+            <h3 class="section-header"><span>✍️</span>Texto e Quiz</h3>
+            <div class="text-container">
+                <h4 class="title-font text-xl text-blue-800 mb-4 border-b border-gray-200 pb-2">Mes Souvenirs d'Enfance</h4>
+                <p class="text-gray-700">
+                    Quand j'étais enfant, j'habitais dans une petite maison à la campagne avec un grand jardin. Tous les jours après l'école, je sortais pour jouer dehors. J'adorais le football et je passais des heures à courir après le ballon avec mes amis du village. Le week-end, c'était différent. Le samedi matin, mon père et moi, nous allions souvent à la pêche à la rivière qui se trouvait près de chez nous. Il ne faisait pas toujours beau, parfois il pleuvait, mais nous étions contents.
+                </p>
+                <p class="text-gray-700 mt-4">
+                    Ma mère, elle, préférait les activités calmes. Elle aimait beaucoup la lecture. Elle avait une grande bibliothèque et elle lisait un nouveau livre chaque semaine. Le dimanche, elle nous préparait toujours un gâteau au chocolat. Ça sentait bon dans toute la maison. Ma sœur, elle, était très créative. Elle dessinait et peignait tout l'après-midi. Ses dessins étaient magnifiques. Le soir, toute la famille se réunissait dans le salon. Nous regardions un film ou nous jouions à des jeux de société. C'était une vie simple, mais nous étions très heureux.
+                </p>
+            </div>
+            
+            <div class="quiz-container">
+                <h4 class="title-font text-xl text-blue-800 mb-4 border-b border-blue-200 pb-2">Quiz de Compreensão</h4>
+                <ol>
+                    <li>Quel était le hobby principal de l'auteur quand il était enfant ?
+                        <ul><li>A) La lecture.</li><li>B) Le football.</li><li>C) Le dessin.</li></ul>
+                    </li>
+                    <li class="mt-4">Qu'est-ce que sa mère aimait faire ?
+                        <ul><li>A) Aller à la pêche.</li><li>B) Cuisiner et lire.</li><li>C) Jouer à des jeux vidéo.</li></ul>
+                    </li>
+                    <li class="mt-4">Que faisait la famille le soir ?
+                        <ul><li>A) Ils sortaient en ville.</li><li>B) Ils travaillaient dans le jardin.</li><li>C) Ils regardaient des films ou jouaient à des jeux.</li></ul>
+                    </li>
+                </ol>
+                <details>
+                    <summary>Ver Gabarito du Quiz</summary>
+                    <div class="answer">1-B, 2-B, 3-C</div>
+                </details>
+            </div>
+        </section>
+
+        <!-- Secção 5: Vocabulário da Aula (Convertido para Cards Mobile) -->
+        <section>
+            <h3 class="section-header"><span>📚</span>Vocabulário da Aula</h3>
+            
+            <div class="vocab-grid">
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Le loisir / Le hobby <span class="vocab-ipa-word">/lə lwa.ziʁ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Le loisir. Le hobby.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O lazer / O hobby</div>
+                        <div class="vocab-tip">Pronúncia: le luá-zír / le o-bí</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Le temps libre <span class="vocab-ipa-word">/lə tɑ̃ libʁ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Le temps libre`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O tempo livre</div>
+                        <div class="vocab-tip">Pronúncia: le tan líbre</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">La lecture <span class="vocab-ipa-word">/la lɛk.tyʁ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`La lecture`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A leitura</div>
+                        <div class="vocab-tip">Pronúncia: la lec-túr</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Lire <span class="vocab-ipa-word">/liʁ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Lire`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Ler</div>
+                        <div class="vocab-tip">Pronúncia: lír</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Le cinéma <span class="vocab-ipa-word">/lə si.ne.ma/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Le cinéma`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O cinema</div>
+                        <div class="vocab-tip">Pronúncia: le si-nê-má</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Le sport <span class="vocab-ipa-word">/lə spɔʁ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Le sport`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O desporto</div>
+                        <div class="vocab-tip">Pronúncia: le spór</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">La musique <span class="vocab-ipa-word">/la my.zik/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`La musique`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A música</div>
+                        <div class="vocab-tip">Pronúncia: la mu-zíque</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Écouter <span class="vocab-ipa-word">/e.ku.te/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Écouter`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Ouvir</div>
+                        <div class="vocab-tip">Pronúncia: ê-cu-tê</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Jouer <span class="vocab-ipa-word">/ʒwe/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Jouer`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Jogar / Brincar / Tocar</div>
+                        <div class="vocab-tip">Pronúncia: ju-ê</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Regarder <span class="vocab-ipa-word">/ʁə.ɡaʁ.de/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Regarder`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Ver / Olhar</div>
+                        <div class="vocab-tip">Pronúncia: Re-gar-dê</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Le jardinage <span class="vocab-ipa-word">/lə ʒaʁ.di.naʒ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Le jardinage`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A jardinagem</div>
+                        <div class="vocab-tip">Pronúncia: le jar-di-náje</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Cuisiner <span class="vocab-ipa-word">/kɥi.zi.ne/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Cuisiner`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Cozinhar</div>
+                        <div class="vocab-tip">Pronúncia: cui-zi-nê</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">La randonnée <span class="vocab-ipa-word">/la ʁɑ̃.dɔ.ne/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`La randonnée`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A caminhada</div>
+                        <div class="vocab-tip">Pronúncia: la Ran-do-nê</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Le vélo <span class="vocab-ipa-word">/lə ve.lo/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Le vélo`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A bicicleta</div>
+                        <div class="vocab-tip">Pronúncia: le vê-lô</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">La natation <span class="vocab-ipa-word">/la na.ta.sjɔ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`La natation`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A natação</div>
+                        <div class="vocab-tip">Pronúncia: la na-ta-si-on</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Le dessin <span class="vocab-ipa-word">/lə dɛ.sɛ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Le dessin`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O desenho</div>
+                        <div class="vocab-tip">Pronúncia: le de-san</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">La peinture <span class="vocab-ipa-word">/la pɛ̃.tyʁ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`La peinture`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A pintura</div>
+                        <div class="vocab-tip">Pronúncia: la pan-túr</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">La photographie <span class="vocab-ipa-word">/la fɔ.tɔ.ɡʁa.fi/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`La photographie`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A fotografia</div>
+                        <div class="vocab-tip">Pronúncia: la fo-to-gra-fí</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Les jeux vidéo <span class="vocab-ipa-word">/le ʒø vi.de.o/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Les jeux vidéo`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Os videojogos</div>
+                        <div class="vocab-tip">Pronúncia: lê jé vi-dê-ô</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Aimer / Adorer <span class="vocab-ipa-word">/ɛ.me/ /a.dɔ.ʁe/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Aimer, Adorer`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Gostar / Adorar</div>
+                        <div class="vocab-tip">Pronúncia: é-mê / a-do-Rê</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Secção 6: Exercícios Práticos -->
+        <section>
+            <h3 class="section-header"><span>✏️</span>Exercícios Práticos</h3>
+            <div class="exercises-container">
+                <ol>
+                    <li>Passe para o imparfait: "Nous chantons." -> "Nous <span class="fill-in-blank"></span>."</li>
+                    <li>Passe para o imparfait: "Je suis fatigué." -> "J'<span class="fill-in-blank"></span> fatigué."</li>
+                    <li>Passe para o imparfait: "Vous faites du sport." -> "Vous <span class="fill-in-blank"></span> du sport."</li>
+                    <li>Traduza para francês: "Ela gostava de dançar."</li>
+                    <li>Passe para o imparfait: "Tu finis tes devoirs." -> "Tu <span class="fill-in-blank"></span> tes devoirs."</li>
+                    <li>Traduza para francês: "Nós morávamos em Paris."</li>
+                    <li>Passe para o imparfait: "Ils lisent un livre." -> "Ils <span class="fill-in-blank"></span> un livre."</li>
+                    <li>Traduza para francês: "Quando eu era criança..."</li>
+                    <li>Passe para o imparfait (negativa): "Je ne mange pas de viande." -> "Je ne <span class="fill-in-blank"></span> pas de viande."</li>
+                    <li>Traduza para francês: "Estava a chover."</li>
+                    <li>Passe para o imparfait: "Elle boit du café." -> "Elle <span class="fill-in-blank"></span> du café."</li>
+                    <li>Traduza para francês: "Eles tinham um gato."</li>
+                    <li>Passe para o imparfait: "Nous prenons le train." -> "Nous <span class="fill-in-blank"></span> le train."</li>
+                    <li>Traduza para francês: "Eu jogava ténis."</li>
+                    <li>Passe para o imparfait: "Vous étudiez." -> "Vous <span class="fill-in-blank"></span>."</li>
+                </ol>
+                <details>
+                    <summary>Ver Gabarito dos Exercícios</summary>
+                    <div class="answer">
+                        1. chantions | 2. étais | 3. faisiez | 4. Elle aimait danser. | 5. finissais | 6. Nous habitions à Paris. | 7. lisaient | 8. Quand j'étais enfant... | 9. mangeais | 10. Il pleuvait. | 11. buvait | 12. Ils avaient un chat. | 13. prenions | 14. Je jouais au tennis. | 15. étudiiez
+                    </div>
+                </details>
+            </div>
+        </section>
+        
+        <!-- Secção 7: Conclusão -->
+        <section>
+            <h3 class="section-header"><span>🏁</span>Conclusão e Como Continuar a Aprender</h3>
+            <div class="grammar-box">
+                <p><strong>Excelente progresso!</strong> Concluiu a Aula 19 e deu um passo crucial ao aprender o <code>Imparfait</code>. Este tempo verbal é a chave para dar cor e contexto às suas histórias no passado. Já não se limita a enumerar ações concluídas; agora consegue descrever o cenário, falar de hábitos e criar uma atmosfera muito mais rica na sua comunicação.</p>
+                
+                <h4 class="mt-4 mb-2 text-xl font-bold">Dicas para praticar:</h4>
+                <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                    <li><strong>Recorde a sua Infância:</strong> Pense nos seus hobbies quando era criança e escreva algumas frases. "Quand j'étais petit(e), j'aimais..., je jouais..., je regardais..."</li>
+                    <li><strong>Descreva uma Foto Antiga:</strong> Pegue numa fotografia antiga e descreva a cena no <code>imparfait</code>. "Sur cette photo, il faisait soleil. Ma mère portait une robe jaune. Nous étions tous très jeunes."</li>
+                    <li><strong>Contraste Passé/Presente:</strong> Pense em como os seus hobbies mudaram. "Avant, je jouais beaucoup aux jeux vidéo. Maintenant, je préfère lire."</li>
+                </ul>
+                <p class="mt-4 text-center">Na próxima aula, vamos continuar a explorar o <code>imparfait</code> e o <code>passé composé</code> em conjunto, aprendendo a usá-los numa mesma frase para contar histórias mais complexas sobre os seus <strong>desportos e atividades físicas</strong>. <strong class="fr-blue-text">Continue assim!</strong></p>
+            </div>
+        </section>
+
+        <!-- Botão Voltar ao Menu (RODAPÉ) -->
+        <a href="https://espaco-liberdade.github.io/FRA/" class="menu-btn mt-8">
+            ⬅ VOLTAR AO MENU PRINCIPAL
+        </a>
+
+        <!-- Rodapé Visual -->
+        <footer class="page-footer">
+            <p class="text-xs text-gray-500">Apostila de Francês Completa - Aula 19</p>
+            <div class="footer-line">
+                <div class="w-1/3 fr-blue-bg"></div>
+                <div class="w-1/3 bg-white"></div>
+                <div class="w-1/3 fr-red-bg"></div>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- SCRIPT DE ÁUDIO (Web Speech API Otimizada) -->
+    <script>
+        let voices = [];
+        
+        // Função para carregar as vozes do sistema
+        function loadVoices() { 
+            voices = window.speechSynthesis.getVoices(); 
+        }
+        
+        // Gatilho essencial para carregamento assíncrono no Mobile/Android
+        if (window.speechSynthesis.onvoiceschanged !== undefined) {
+            window.speechSynthesis.onvoiceschanged = loadVoices;
+        }
+        
+        // Tentativa de carregamento imediato
+        loadVoices();
+
+        // Função de disparo do Áudio Nativo
+        function playAudio(text) {
+            if ('speechSynthesis' in window) {
+                // Cancela o áudio atual caso o aluno clique rapidamente em outro
+                window.speechSynthesis.cancel();
+
+                // Converte para minúsculas para otimizar leitura silábica/fonética
+                const textToRead = text.toLowerCase();
+                const utterance = new SpeechSynthesisUtterance(textToRead);
+                
+                // Força o idioma para FRANCÊS
+                utterance.lang = 'fr-FR'; 
+                utterance.rate = 0.85; // Velocidade ideal para aprendizagem
+
+                // Recarrega vozes se a array estiver vazia (bug comum no Android)
+                if (voices.length === 0) {
+                    voices = window.speechSynthesis.getVoices();
+                }
+                
+                // LÓGICA DE SELEÇÃO INTELIGENTE DE VOZ (Anti-sotaque Português)
+                let targetVoice = voices.find(voice => 
+                    voice.lang === 'fr-FR' && (voice.name.includes('Premium') || voice.name.includes('Google') || voice.name.includes('Enhanced') || voice.name.includes('Thomas') || voice.name.includes('Marie'))
+                );
+
+                if (!targetVoice) {
+                    targetVoice = voices.find(voice => voice.lang === 'fr-FR' && !voice.localService);
+                }
+
+                if (!targetVoice) {
+                    targetVoice = voices.find(voice => voice.lang === 'fr-FR');
+                }
+
+                if (!targetVoice) {
+                    targetVoice = voices.find(voice => voice.lang.startsWith('fr'));
+                }
+
+                if (targetVoice) {
+                    utterance.voice = targetVoice;
+                }
+
+                // Toca o áudio
+                window.speechSynthesis.speak(utterance);
+            } else {
+                alert("Desculpe, a tecnologia de áudio não é suportada no seu navegador. Tente utilizar o Google Chrome ou Safari.");
+            }
+        }
+    </script>
+</body>
+</html>
